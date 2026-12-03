@@ -1,4 +1,4 @@
 interface:
   display_name: "Obsidian 文献精读与脉络图"
   short_description: "按文献总览、逐篇精读、阅读顺序与分组脉络图构建可追溯的研究笔记"
-  default_prompt: "使用 $obsidian-paper-lineage 将这些论文整理进 Obsidian，先做文献总览，再逐篇精读，最后建立阅读顺序与文献脉络图。"
+  default_prompt: "使用 $obsidian-paper-lineage 将这些论文整理进 Obsidian，先做文献总览，再逐篇精读，最后建立阅读顺序与标注会议或期刊、年份的文献脉络图。"
